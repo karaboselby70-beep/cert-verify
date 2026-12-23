@@ -40,7 +40,7 @@ data/sample-class.json              5 fictional graduates
 
 ## Run it
 
-Needs Node.js 18 or newer.
+Needs Node.js 22 or newer (Hardhat 2.30 requires it).
 
 ```bash
 npm install
