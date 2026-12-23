@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificate Verifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Certificate Verifier</h1>
+      <p>Check that an academic certificate is genuine, unchanged and not revoked. The certificate never leaves your browser: only its fingerprint is looked up on the blockchain.</p>
+    </header>
+
+    <section id="drop" class="drop" tabindex="0">
+      <p><strong>Drop a certificate file here</strong> or</p>
+      <label class="button">Choose file<input id="file" type="file" accept=".json,application/json" hidden></label>
+      <details>
+        <summary>Or paste the certificate text</summary>
+        <textarea id="paste" rows="8" placeholder='{"certificateId": "...", ...}'></textarea>
+        <button id="check-paste" type="button">Check</button>
+      </details>
+    </section>
+
+    <section id="result" class="result" hidden>
+      <div id="verdict" class="verdict"></div>
+      <dl id="details"></dl>
+      <p class="fingerprint">Fingerprint <code id="hash"></code></p>
+    </section>
+
+    <footer id="network">Connecting to the registry…</footer>
+  </main>
+  <script src="vendor/ethers.umd.min.js"></script>
+  <script src="/lib/certificate.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

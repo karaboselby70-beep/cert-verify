@@ -1,0 +1,23 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npx hardhat compile
+      - run: npx hardhat test
+      - name: End-to-end demo on a local chain
+        run: |
+          npx hardhat node > node.log 2>&1 &
+          sleep 8
+          npx hardhat cert:deploy --network localhost
+          npx hardhat cert:issue --network localhost
+          npx hardhat cert:check out/certificates/RIT2023001-2026-1.json --network localhost

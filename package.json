@@ -1,0 +1,30 @@
+{
+  "name": "cert-verify",
+  "version": "1.0.0",
+  "description": "Tamper-proof academic certificate verification on Ethereum (Solidity + Hardhat), with a browser verifier",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "chain": "hardhat node",
+    "deploy": "hardhat cert:deploy --network localhost",
+    "issue": "hardhat cert:issue --network localhost",
+    "check": "hardhat cert:check --network localhost",
+    "revoke": "hardhat cert:revoke --network localhost",
+    "web": "node scripts/serve.js 8080"
+  },
+  "keywords": [
+    "blockchain",
+    "solidity",
+    "hardhat",
+    "ethereum",
+    "certificates"
+  ],
+  "author": "Karabo Selby Motsheudi",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.24"
+  },
+  "private": true
+}

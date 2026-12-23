@@ -1,0 +1,7 @@
+[
+  { "studentName": "Thando Mokoena", "studentNumber": "RIT2023001", "qualification": "Diploma in Software Development", "awardedOn": "2026-12-04" },
+  { "studentName": "Lerato Dlamini", "studentNumber": "RIT2023002", "qualification": "Diploma in Software Development", "awardedOn": "2026-12-04" },
+  { "studentName": "Sipho Nkosi", "studentNumber": "RIT2023003", "qualification": "Higher Certificate in Data Science", "awardedOn": "2026-12-04" },
+  { "studentName": "Ayesha Patel", "studentNumber": "RIT2023004", "qualification": "Diploma in Network Engineering", "awardedOn": "2026-12-04" },
+  { "studentName": "Kagiso Molefe", "studentNumber": "RIT2023005", "qualification": "Higher Certificate in Data Science", "awardedOn": "2026-12-04" }
+]
